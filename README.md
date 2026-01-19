@@ -41,6 +41,7 @@ This project focuses on:
 - Writing parameterized SQL queries to prevent injection
 - Handling optional user input cleanly
 - Understanding database connections and transactions
+- Gaining familiarity with the `sqlite3` module through hands-on practice and documentation
 
 ## Future Upgrades
 - Add input validation
